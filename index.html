@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestório</title>
+
+<meta name="description"
+content="Consultoria em gestão, qualidade, sustentabilidade, certificação e formação. Soluções para empresas, associações e entidades públicas.">
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #333333;
+}
+
+header {
+ background-image: url('images/ceu.jpg');
+ background-size: cover;
+ background-position: center;
+ height: 400px;
+ display: flex;
+ justify-content: center;
+ align-items: flex-end;
+ position: relative;
+ padding: 0;
+}
+
+.imagem-superior {
+ position: absolute;
+ top: 20px;
+ left: 20px;
+ width: 120px;
+ height: auto;
+}
+
+header img {
+    max-width: 700px;
+    width: 75%;
+    height: auto;
+
+    display: block;
+    margin-bottom: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    color: #0A4D88;
+}
+
+.servicos {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.cartao {
+
+ background: white;
+
+ padding: 25px;
+
+ border-radius: 8px;
+
+ box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+
+ min-height: 250px;
+
+ display: flex;
+
+ flex-direction: column;
+
+ justify-content: center;
+
+ text-align: center;
+
+ cursor: pointer;
+}
+
+.cartao h3 {
+    color: #0A4D88;
+    margin-bottom: 15px;
+}
+.cartao h3 {
+    color: #0A4D88;
+    margin-top: 0;
+}
+
+.contactos {
+
+ 	background:#0A4D88;
+
+	color:white;
+
+	text-align:center;
+
+ 	padding:20px 20px;
+
+ 	margin-top:40px;
+}
+
+.formulario-contacto{
+
+    max-width:800px;
+
+    margin:50px auto;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.10);
+}
+
+.formulario-contacto h2{
+
+    text-align:center;
+
+    color:#0A4D88;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #cccccc;
+
+    border-radius:5px;
+
+    box-sizing:border-box;
+}
+
+.formulario-contacto button{
+
+    background:#0A4D88;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+.formulario-contacto button:hover{
+
+    background:#08335b;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #08335b;
+    color: white;
+}
+
+.menu{
+
+ width:100%;
+
+ background:#0A4D88;
+
+ padding:15px 0;
+
+ text-align:center;
+
+ box-sizing:border-box;
+}
+
+.menu a{
+
+ color:white;
+
+ text-decoration:none;
+
+ margin:0 12px;
+
+ font-weight:bold;
+
+ display:inline-block;
+}
+
+.menu a:hover{
+
+ text-decoration:underline;
+}
+
+.link-cartao {
+
+ text-decoration: none;
+
+ color: inherit;
+
+ display: contents;
+
+}
+
+.link-cartao:hover .cartao {
+    transform: translateY(-5px);
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+footer{
+
+ text-align:center;
+
+ padding:20px;
+
+ background:#08335b;
+
+ color:white;
+}
+
+footer a{
+
+ color:white;
+
+ text-decoration:none;
+
+ font-weight:bold;
+}
+
+footer a:hover{
+
+ text-decoration:underline;
+}
+
+.botao-contacto{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:12px 25px;
+
+    background:white;
+
+    color:#0A4D88;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    font-weight:bold;
+}
+
+.botao-contacto:hover{
+
+    background:#f2f2f2;
+}
+
+.linha-contactos{
+
+    margin:15px 0;
+
+    font-size:18px;
+}
+
+.linha-contactos span{
+
+    margin:0 15px;
+
+    font-weight:bold;
+}
+
+.contactos a,
+.contactos a:visited{
+
+    color:white;
+
+    text-decoration:none;
+}
+
+.contactos a:hover{
+
+    text-decoration:underline;
+}
+
+.botao-contacto{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:12px 25px;
+
+    background:white;
+
+    color:#0A4D88 !important;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    font-weight:bold;
+}
+
+.botao-contacto:hover{
+
+    background:#f2f2f2;
+
+    color:#08335b !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+	<img src="images/logo-gestorioold.png"
+    		alt="Logótipo antigo"
+     		class="imagem-superior">
+
+   	<img src="images/logo-gestorio.png" alt="Gestório">
+
+</header>
+
+<nav class="menu">
+
+    <a href="index.html">Início</a>
+
+    <a href="assessoria.html">Assessoria</a>
+
+    <a href="sustentabilidade.html">Sustentabilidade</a>
+
+    <a href="formacao.html">Formação</a>
+
+    <a href="qualidade.html">Qualidade</a>
+
+    <a href="reengenharia.html">Reengenharia</a>
+
+    <a href="certificacao.html">Certificação</a>
+
+</nav>
+
+<div class="hero">
+    <h1>Consultoria em Gestão</h1>
+
+    <p>
+        Apoiamos empresas, associações e entidades públicas
+        nas áreas da qualidade, certificação,
+        sustentabilidade e formação.
+    </p>
+</div>
+
+<h2 style="text-align:center;color:#0A4D88;">
+    Áreas de Negócio
+</h2>
+
+<div class="servicos">
+
+    <a href="assessoria.html" class="link-cartao">
+      <div class="cartao">
+        <h3>Assessoria de Gestão</h3>
+        <p>
+            Apoio personalizado à gestão, adaptado às necessidades e objetivos de cada organização.
+        </p>
+      </div>
+    </a>
+
+   <a href="sustentabilidade.html" class="link-cartao">
+	<div class="cartao">
+        <h3>Relatórios de Sustentabilidade</h3>
+        <p>
+            Implementação de metodologias e sistemas de recolha de dados para elaboração de relatórios de sustentabilidade alinhados com os princípios ESG.
+        </p>
+    </div>
+</a>
+
+   <a href="formacao.html" class="link-cartao">
+	<div class="cartao">
+        <h3>Formação e Team Building</h3>
+        <p>
+            Programas de capacitação, desenvolvimento de competências e fortalecimento do trabalho em equipa.
+        </p>
+    </div>
+</a>
+
+    <a href="qualidade.html" class="link-cartao">
+	<div class="cartao">
+	<h3>Sistemas de Gestão da Qualidade</h3>
+	<p>
+	    Concepção, implementação e melhoria de sistemas de gestão da qualidade adequados à realidade de cada cliente.
+	</p>
+     </div>
+</a>
+
+       <a href="reengenharia.html" class="link-cartao">
+
+    <div class="cartao">
+        <h3>Organização e Reengenharia de Processos</h3>
+
+        <p>
+            Otimização de processos, aumento da eficiência operacional e melhoria do desempenho organizacional.
+        </p>
+    </div>
+
+</a>
+
+    <a href="certificacao.html" class="link-cartao">
+
+    <div class="cartao">
+
+        <h3>Certificação de Serviço</h3>
+
+        <p>
+            Apoio à obtenção e manutenção de certificações, garantindo conformidade com requisitos normativos e boas práticas.
+        </p>
+
+    </div>
+
+</a>
+
+</div>
+
+<div class="contactos">
+
+ <h2>Contactos</h2>
+
+  <p class="linha-contactos">
+
+     <a href="tel:+351916336070">+351 916 336 070</a>
+
+	|
+
+	<a href="mailto:geral@gestorio.com">geral@gestorio.com</a>
+
+	|
+
+	<a href="https://www.gestorio.com">www.gestorio.com</a>
+
+ </p>
+
+ <p>
+     <a href="contactos.html" class="botao-contacto">
+        Pedido de Contacto
+     </a>
+ </p>
+
+</div>
+
+<footer>
+
+<p>
+© Gestório - Consultores de Gestão, Lda.
+</p>
+
+<p>
+
+<a href="quem-somos.html">Quem Somos</a>
+
+&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="clientes.html">Clientes e Referências</a>
+
+&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="privacidade.html">Política de Privacidade</a>
+</p>
+
+</footer>
+
+</body>
+</html>
