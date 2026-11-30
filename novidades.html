@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Novidades para Si | Gestório - Consultores de Gestão</title>
+
+<meta name="description"
+content="Notícias, publicações, eventos, legislação e temas de interesse nas áreas da gestão, qualidade, sustentabilidade, formação e certificação.">
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+    color:#333333;
+
+    background-image:url('images/fundo.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+header{
+    background-image:url('images/ceu.jpg');
+    background-size:cover;
+    background-position:center;
+
+    height:300px;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+
+    position:relative;
+}
+
+.imagem-superior{
+    position:absolute;
+    top:20px;
+    left:20px;
+    width:120px;
+}
+
+.logo-principal{
+    width:70%;
+    max-width:650px;
+}
+
+.menu{
+    width:100%;
+    background:#0A4D88;
+    padding:15px 0;
+    text-align:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    text-decoration:underline;
+}
+
+.conteudo{
+    max-width:1000px;
+    margin:50px auto;
+    padding:30px;
+
+    background:rgba(255,255,255,0.95);
+
+    border-radius:10px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align:center;
+    color:#0A4D88;
+}
+
+h2{
+    color:#0A4D88;
+}
+
+.filtros{
+    text-align:center;
+    margin:30px 0;
+}
+
+.tema-botao{
+    display:inline-block;
+    margin:5px;
+    padding:10px 15px;
+    background:#0A4D88;
+    color:white;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.tema-botao:hover{
+    background:#08335b;
+}
+
+.noticia{
+
+    background:white;
+
+    margin:25px 0;
+
+    padding:20px;
+
+    border-left:5px solid #0A4D88;
+
+    border-radius:8px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.10);
+}
+
+.data{
+    font-size:0.9em;
+    color:#666666;
+}
+
+.tema{
+    display:inline-block;
+
+    margin-left:10px;
+
+    padding:4px 10px;
+
+    background:#0A4D88;
+
+    color:white;
+
+    border-radius:15px;
+
+    font-size:0.85em;
+}
+
+.noticia h3{
+    color:#0A4D88;
+}
+
+.noticia a{
+    color:#0A4D88;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.noticia a:hover{
+    text-decoration:underline;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#0A4D88;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.botao:hover{
+    background:#08335b;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#08335b;
+    color:white;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+.item-noticia{
+
+    padding:15px 0;
+
+    border-bottom:1px solid #dddddd;
+}
+
+.item-noticia:last-child{
+
+    border-bottom:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="images/logo-gestorioold.png"
+     alt=""
+     class="imagem-superior">
+
+<img src="images/logo-gestorio.png"
+     alt="Gestório"
+     class="logo-principal">
+
+</header>
+
+<nav class="menu">
+
+<a href="index.html">Início</a>
+<a href="assessoria.html">Assessoria</a>
+<a href="sustentabilidade.html">Sustentabilidade</a>
+<a href="formacao.html">Formação</a>
+<a href="qualidade.html">Qualidade</a>
+<a href="reengenharia.html">Reengenharia</a>
+<a href="certificacao.html">Certificação</a>
+
+</nav>
+
+<div class="conteudo">
+
+<h1>Novidades para Si</h1>
+
+<p>
+Selecionámos notícias, publicações, eventos, iniciativas e informação
+potencialmente relevante para a sua atividade.
+</p>
+
+</div>
+
+<div class="filtros">
+
+    <button onclick="filtrarNoticias('todas')">Todas</button>
+
+    <button onclick="filtrarNoticias('qualidade')">Qualidade</button>
+
+    <button onclick="filtrarNoticias('sustentabilidade')">Sustentabilidade</button>
+
+    <button onclick="filtrarNoticias('formacao')">Formação</button>
+
+    <button onclick="filtrarNoticias('certificacao')">Certificação</button>
+
+</div>
+
+<div class="noticia certificacao">
+
+ <span class="data">31 Novembro 2026</span>
+
+    <h3>Gestao AI Certificada</h3>
+
+    <p>Já existe uma certificação Internacional ISO 42001 para gestão da IA.</p>
+
+    <a href="https://eco.sapo.pt/2026/11/23/tinkle-e-a-primeira-consultora-de-comunicacao-em-espanha-e-portugal-a-obter-a-certificacao-internacional-iso-42001-de-gestao-da-inteligencia-artificial/" target="_blank">Consultar fonte original</a>
+
+</div>
+
+<div class="noticia qualidade">
+
+    <span class="data">30 Novembro 2026</span>
+
+    <h3>PME's e Startups apostam na Qualidade</h3>
+
+    <p>Melhoria contínua e adopção de Sistemas de Gestão de Qualidade com o apoio do IPQ.</p>
+
+    <a href="https://diariodistrito.sapo.pt/aposta-das-pme-na-gestao-de-qualidade-ate-2030/" target="_blank">Consultar fonte original</a>
+
+</div>
+
+<div class="noticia sustentabilidade">
+
+    <span class="data">30 Novembro 2026</span>
+
+    <h3>ESG Portugal Fórum</h3>
+
+    <p>A 6.ª edição da ESG Portugal Fórum terá lugar no dia 09 de dezembro.</p>
+
+    <a href="https://eco.sapo.pt/2026/11/27/esg-portugal-forum-regressa-para-debater-os-desafios-da-sustentabilidade-e-da-resiliencia-europeia/" target="_blank">Consultar fonte original</a>
+
+</div>
+
+<div class="noticia formacao">
+
+    <span class="data">30 Novembro 2026</span>
+
+    <h3>Formação AI Gratuita</h3>
+
+    <p>O Governo Português avança com IA gratuita para funcionários Públicos.</p>
+
+    <a href="https://pplware.sapo.pt/inteligencia-artificial/governo-lanca-programa-de-formacao-gratuita-em-inteligencia-artificial/" target="_blank">Consultar fonte original</a>
+
+</div>
+
+<div class="noticia certificacao">
+
+    <span class="data">25 Novembro 2026</span>
+
+    <h3>Cibersegurança</h3>
+
+    <p>Esquema de Certificação de Cibersegurança em consulta pública até 04 de Dezembro.</p>
+
+    <a href="https://tek.sapo.pt/extras/site-do-dia/artigos/esquema-de-certificacao-de-ciberseguranca-em-consulta-publica/" target="_blank">Consultar fonte original</a>
+
+</div>
+
+<a href="index.html" class="botao">
+Voltar à Página Inicial
+</a>
+
+</div>
+
+<footer>
+
+<p>
+© Gestório - Consultores de Gestão, Lda.
+</p>
+
+
+</footer>
+
+<script>
+
+function filtrarNoticias(categoria) {
+
+    let noticias = document.querySelectorAll('.noticia');
+
+    noticias.forEach(function(noticia) {
+
+        if(categoria === 'todas') {
+
+            noticia.style.display = 'block';
+
+        } else if(noticia.classList.contains(categoria)) {
+
+            noticia.style.display = 'block';
+
+        } else {
+
+            noticia.style.display = 'none';
+
+        }
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
